@@ -1,0 +1,53 @@
+<mvc:View controllerName="com.applexus.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+   
+<!-- <VBox id= "v1">
+     <Input id ="in1" placeholder="Enter value" width="300px"> </Input>
+     <Input id ="in2" placeholder="Enter value" width="300px"> </Input>
+<HBox id = "h1">
+    <Button id ="b1" text="/" press="onPress" class="sapUiSmallMargin"/>
+    <Button id ="b2" text="*" press="onPress" class="sapUiSmallMargin"/>
+    <Button id ="b3" text="+" press="onPress" class="sapUiSmallMargin"/>
+    <Button id ="b4" text="-" press="onPress" class="sapUiSmallMargin"/>
+    
+</HBox>
+ <Input id ="in3" placeholder="Result" width="300px" > </Input>
+    </VBox> -->
+
+
+    <VBox id= "vb1" alignContent="Center" width="300px" gap="8px">
+   
+    <Input id="in1" placeholder="Enter first number" width="300px" textAlign="End"></Input>
+   
+        <HBox id = "hb1" justifyContent="SpaceBetween" width="300px">
+            <Button id="b1" press="onPress" width="40px" text="7"></Button>
+            <Button id="b2" press="onPress" width="40px" text="8"></Button>
+            <Button id="b3" press="onPress" width="40px" text="9"></Button>
+            <Button id="b4" press="onPress" width="40px" text="/" ></Button>
+        </HBox>
+        <HBox id= "hb2" justifyContent="SpaceBetween" width="300px">
+            <Button id="b5" press="onPress" width="40px" text="4"></Button>
+            <Button id="b6" press="onPress" width="40px" text="5"></Button>
+            <Button id="b7" press="onPress" width="40px" text="6"></Button>
+            <Button id="b8" press="onPress" width="40px" text="X"></Button>
+        </HBox>
+        <HBox id= "hb3" justifyContent="SpaceBetween" width="300px">
+            <Button id="b9" press="onPress" width="40px" text="1"></Button>
+            <Button id="b10" press="onPress" width="40px" text="2"></Button>
+            <Button id="b11" press="onPress" width="40px" text="3"></Button>
+            <Button id="b12" press="onPress" width="40px" text="-"></Button>
+        </HBox>
+        <HBox id= "hb4" justifyContent="SpaceBetween" width="300px">
+            <Button id="b13" press="onPress" width="40px" text="0"></Button>
+            <Button id="b14" press="onPress" width="40px" text="C"></Button>
+            <Button id="b15" press="onPress" width="40px" text="="></Button>
+            <Button id="b16" press="onPress" width="40px" text="+"></Button>
+        </HBox>
+   
+   </VBox>
+    
+    </Page>
+</mvc:View>
